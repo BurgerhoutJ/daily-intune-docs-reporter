@@ -299,5 +299,13 @@
   "Intune::STIG audit baselines for Windows devices in commercial tenants": "2026-10-26T00:00:00.000Z",
   "Windows Autopilot::Block on Enterprise App Management auto-update apps during the Enrollment Status Page": "2026-10-29T00:00:00.000Z",
   "Windows Autopilot device preparation::Block on Enterprise App Management auto-update apps in Windows Autopilot device preparation policies": "2026-10-29T00:00:00.000Z",
-  "Windows 365 Link::New build released: Windows 365 Link November Quality Update version 26300.9974": "2026-11-09T00:00:00.000Z"
+  "Windows 365 Link::New build released: Windows 365 Link November Quality Update version 26300.9974": "2026-11-09T00:00:00.000Z",
+  "Intune::Automate tasks with local actions on Android Enterprise devices": "2026-11-16T00:00:00.000Z",
+  "Intune::New settings for macOS in the settings catalog": "2026-11-16T00:00:00.000Z",
+  "Intune::Group exclusions and built-in group targeting for PowerShell scripts on Windows": "2026-11-16T00:00:00.000Z",
+  "Intune::Require Google Workspace authentication on Android Enterprise devices": "2026-11-16T00:00:00.000Z",
+  "Intune::Increase Intune management agent check-ins on macOS": "2026-11-16T00:00:00.000Z",
+  "Intune::Maintenance windows for operating system and driver updates on Windows": "2026-11-16T00:00:00.000Z",
+  "Intune::Configure evaluation frequency for custom compliance scripts on Windows and macOS": "2026-11-16T00:00:00.000Z",
+  "Intune::Get more remediation guidance in Windows Autopatch reports": "2026-11-16T00:00:00.000Z"
 }
