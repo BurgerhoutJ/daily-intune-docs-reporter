@@ -307,5 +307,10 @@
   "Intune::Increase Intune management agent check-ins on macOS": "2026-11-16T00:00:00.000Z",
   "Intune::Maintenance windows for operating system and driver updates on Windows": "2026-11-16T00:00:00.000Z",
   "Intune::Configure evaluation frequency for custom compliance scripts on Windows and macOS": "2026-11-16T00:00:00.000Z",
-  "Intune::Get more remediation guidance in Windows Autopatch reports": "2026-11-16T00:00:00.000Z"
+  "Intune::Get more remediation guidance in Windows Autopatch reports": "2026-11-16T00:00:00.000Z",
+  "Intune::Share device diagnostics during Remote Help sessions on Windows": "2026-11-16T00:00:00.000Z",
+  "Intune::Keep work files in OneDrive for Business with Edge for Business on Windows": "2026-11-16T00:00:00.000Z",
+  "Intune::New and updated settings for Windows in the settings catalog": "2026-11-16T00:00:00.000Z",
+  "Intune::Manage Windows Server devices with Microsoft Intune (Insider preview)": "2026-11-16T00:00:00.000Z",
+  "Intune::CIS benchmark auditing for Windows 11 devices (public preview)": "2026-11-16T00:00:00.000Z"
 }
