@@ -312,5 +312,6 @@
   "Intune::Keep work files in OneDrive for Business with Edge for Business on Windows": "2026-11-16T00:00:00.000Z",
   "Intune::New and updated settings for Windows in the settings catalog": "2026-11-16T00:00:00.000Z",
   "Intune::Manage Windows Server devices with Microsoft Intune (Insider preview)": "2026-11-16T00:00:00.000Z",
-  "Intune::CIS benchmark auditing for Windows 11 devices (public preview)": "2026-11-16T00:00:00.000Z"
+  "Intune::CIS benchmark auditing for Windows 11 devices (public preview)": "2026-11-16T00:00:00.000Z",
+  "Intune::Install available declarative VPP and LOB apps in Company Portal": "2026-11-30T00:00:00.000Z"
 }
