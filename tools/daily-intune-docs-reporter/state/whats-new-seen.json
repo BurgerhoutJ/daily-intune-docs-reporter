@@ -377,5 +377,6 @@
   "Microsoft Entra::General Availability - Unified risk signals across the hybrid attack chain": "2026-07-01T00:00:00.000Z",
   "Microsoft Entra::General Availability - Prevent Conditional Access bypass during Windows Hello enrollment": "2026-07-01T00:00:00.000Z",
   "Microsoft Entra::General Availability - Migration Policy Analyzer path recommendations": "2026-07-01T00:00:00.000Z",
-  "Intune::Configure evaluation frequency for custom compliance scripts on Windows": "2026-11-16T00:00:00.000Z"
+  "Intune::Configure evaluation frequency for custom compliance scripts on Windows": "2026-11-16T00:00:00.000Z",
+  "Windows Autopilot device preparation::Desktop onboarding in Company Portal for Windows Autopilot device preparation": "2026-12-08T00:00:00.000Z"
 }
